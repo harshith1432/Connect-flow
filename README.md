@@ -1,5 +1,7 @@
 # ConnectFlow
 
+[![CI](https://github.com/harshith1432/Connect-flow/actions/workflows/ci.yml/badge.svg)](https://github.com/harshith1432/Connect-flow/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/python-3.12-blue.svg)
+
 ConnectFlow is an Enterprise SaaS platform featuring a dynamic CRM dashboard built with a decoupled architecture. The platform consists of a **Next.js frontend** for lightning-fast user interactions and a **Flask backend** for robust API services, both fully integrated with **Supabase PostgreSQL**.
 
 ## 🏗 Architecture
